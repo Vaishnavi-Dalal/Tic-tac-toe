@@ -1,0 +1,84 @@
+body {
+  font-family: "Arial", sans-serif;
+  background-color: #f0f8ff;
+  background-image: url("https://cdn.wallpapersafari.com/12/68/1VxAfWn.webp");
+  background-size: cover;
+  background-position: center;
+  color: #333;
+}
+#main {
+  max-width: 400px;
+  margin: 100px auto; /* Center the content vertically */
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2); /* Increased shadow for depth */
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+h1 {
+  color: orangered;
+  margin-bottom: 20px;
+  font-size: 2.5em; /* Increased font size */
+}
+
+p {
+  margin-bottom: 20px;
+  font-size: 1.2em; /* Slightly larger text for readability */
+}
+
+.ui {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px; /* Add space above the grid */
+}
+.row {
+  display: flex;
+}
+
+.cell {
+  width: 80px;
+  height: 80px;
+  font-size: 36px;
+  text-align: center;
+  border: 2px solid #ccc;
+  cursor: pointer;
+  background-color: #e0e0e0;
+  margin: 5px;
+  /* Slightly larger margin */
+  transition: background-color 0.3s;
+}
+
+.cell:hover {
+  background-color: #d0d0d0;
+}
+
+.cell:disabled {
+  background-color: #f8f8f8;
+  cursor: not-allowed;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: dodgerblue;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s; /* Smooth hover effect */
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+#result {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: dodgerblue;
+  font-size: 20px;
+  margin-top: 20px;
+  font-weight: bold;
+}
